@@ -1,0 +1,31 @@
+{
+  "name": "mash-dsh-bundle",
+  "version": "0.1.0",
+  "description": "MASH bundle for DeepSeek Harness: MASHWOOD output rules, local model routing advice and the MASH working rules.",
+  "license": "MIT",
+  "author": "MASH",
+  "type": "module",
+  "main": "index.js",
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "dsh": ">=0.3.0-rc.0 <0.4.0-0"
+  },
+  "peerDependencies": {
+    "@deepseek-ai/cordis": "~4.2.1",
+    "@deepseek-ai/dsh-tools": ">=0.3.0 <0.4.0"
+  },
+  "devDependencies": {
+    "@deepseek-ai/cordis": "~4.2.1",
+    "@deepseek-ai/dsh-tools": "0.3.0-rc.4"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}
